@@ -1,0 +1,23 @@
+﻿{
+  "overrides": {
+    "": {
+      "ModularAvatarBoneProxy": {
+        "attachmentMode": "2"
+      },
+      "Transform": {
+        "m_LocalPosition.y": "1.0952766",
+        "m_LocalPosition.z": "0.0165"
+      }
+    },
+    "/Hair_BackSideLayer1": {
+      "SkinnedMeshRenderer": {
+        "blendShape.BackSideLayer1: ExpandDepth": "20.3"
+      }
+    },
+    "/Hair": {
+      "SkinnedMeshRenderer": {
+        "blendShape.BackSideLayer1: ExpandDepth": "20.3"
+      }
+    }
+  }
+}
