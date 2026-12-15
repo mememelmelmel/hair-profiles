@@ -1,0 +1,13 @@
+﻿{
+  "overrides": {
+    "": {
+      "Transform": {
+        "m_LocalScale.x": "1.2",
+        "m_LocalScale.y": "1.2",
+        "m_LocalScale.z": "1.2",
+        "m_LocalPosition.y": "1.1521",
+        "m_LocalPosition.z": "-0.0095"
+      }
+    }
+  }
+}

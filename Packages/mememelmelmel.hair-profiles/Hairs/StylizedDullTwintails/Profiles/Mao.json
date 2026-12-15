@@ -1,0 +1,26 @@
+﻿{
+  "overrides": {
+    "/Hair": {
+      "Transform": {
+        "m_LocalPosition.z": "-0.0261"
+      },
+      "SkinnedMeshRenderer": {
+        "blendShape.BackSideLooseStrands: MoveForward": "66"
+      }
+    },
+    "": {
+      "Transform": {
+        "m_LocalScale.x": "1.1",
+        "m_LocalScale.y": "1.1",
+        "m_LocalScale.z": "1.1",
+        "m_LocalPosition.y": "1.327623",
+        "m_LocalPosition.z": "0.009045"
+      }
+    },
+    "/Hair_BackSide": {
+      "SkinnedMeshRenderer": {
+        "blendShape.BackSideLooseStrands: MoveForward": "66"
+      }
+    }
+  }
+}

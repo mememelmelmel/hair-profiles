@@ -1,0 +1,29 @@
+﻿{
+  "overrides": {
+    "": {
+      "Transform": {
+        "m_LocalScale.x": "1.1",
+        "m_LocalScale.y": "1.07",
+        "m_LocalScale.z": "1.07",
+        "m_LocalPosition.y": "1.0313",
+        "m_LocalPosition.z": "-0.0063"
+      }
+    },
+    "/Hair": {
+      "SkinnedMeshRenderer": {
+        "blendShape.SideBangs: ExpandWidth": "15.9",
+        "blendShape.BackSide: ExpandWidth": "43"
+      }
+    },
+    "/Hair_SideBangs": {
+      "SkinnedMeshRenderer": {
+        "blendShape.SideBangs: ExpandWidth": "15.9"
+      }
+    },
+    "/Hair_BackSide": {
+      "SkinnedMeshRenderer": {
+        "blendShape.BackSide: ExpandWidth": "43"
+      }
+    }
+  }
+}

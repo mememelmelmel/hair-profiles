@@ -1,0 +1,10 @@
+﻿{
+  "overrides": {
+    "": {
+      "Transform": {
+        "m_LocalPosition.y": "1.017",
+        "m_LocalPosition.z": "-0.0362"
+      }
+    }
+  }
+}

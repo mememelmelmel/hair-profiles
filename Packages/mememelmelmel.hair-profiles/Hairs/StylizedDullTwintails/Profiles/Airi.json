@@ -1,0 +1,15 @@
+﻿{
+  "overrides": {
+    "/Hair": {
+      "Transform": {
+        "m_LocalPosition.z": "0.0009"
+      }
+    },
+    "": {
+      "Transform": {
+        "m_LocalPosition.y": "1.0953",
+        "m_LocalPosition.z": "0.0041000014"
+      }
+    }
+  }
+}

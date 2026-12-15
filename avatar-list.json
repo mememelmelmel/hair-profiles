@@ -494,5 +494,33 @@
   "Zome": {
     "name": "ゾメ",
     "itemUrl": "https://booth.pm/ja/items/4118550"
+  },
+  "Blancmange": {
+    "name": "ブラマンジュ",
+    "itemUrl": "https://booth.pm/ja/items/2537667"
+  },
+  "Kaya": {
+    "name": "華夜",
+    "itemUrl": "https://booth.pm/ja/items/3480756"
+  },
+  "Midaris": {
+    "name": "ミダリス",
+    "itemUrl": "https://booth.pm/ja/items/8775542"
+  },
+  "Salt": {
+    "name": "ソルト",
+    "itemUrl": "https://booth.pm/ja/items/8962830"
+  },
+  "Savarum": {
+    "name": "サバラム",
+    "itemUrl": "https://booth.pm/ja/items/7731139"
+  },
+  "Tigria": {
+    "name": "ティグリア",
+    "itemUrl": "https://booth.pm/ja/items/8018364"
+  },
+  "Tomino": {
+    "name": "トミノ",
+    "itemUrl": "https://booth.pm/ja/items/4930449"
   }
 }

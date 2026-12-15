@@ -1,0 +1,37 @@
+﻿{
+  "overrides": {
+    "": {
+      "ModularAvatarBoneProxy": {
+        "attachmentMode": "2"
+      },
+      "Transform": {
+        "m_LocalScale.x": "0.95000005",
+        "m_LocalScale.y": "0.95000005",
+        "m_LocalScale.z": "0.95000005",
+        "m_LocalPosition.y": "0.8845",
+        "m_LocalPosition.z": "0.0001450004",
+        "m_ConstrainProportionsScale": "1"
+      }
+    },
+    "/Hair": {
+      "SkinnedMeshRenderer": {
+        "blendShape.SideBangs: ExpandWidth": "13.1",
+        "blendShape.BackSideEar: Outer": "50.1",
+        "blendShape.BackSideEar: FillToForward": "38.8",
+        "blendShape.BackSideLooseStrands: MoveForward": "34.2"
+      }
+    },
+    "/Hair_SideBangs": {
+      "SkinnedMeshRenderer": {
+        "blendShape.SideBangs: ExpandWidth": "13.1"
+      }
+    },
+    "/Hair_BackSide": {
+      "SkinnedMeshRenderer": {
+        "blendShape.BackSideLooseStrands: MoveForward": "34.2",
+        "blendShape.BackSideEar: Outer": "50.1",
+        "blendShape.BackSideEar: FillToForward": "38.8"
+      }
+    }
+  }
+}

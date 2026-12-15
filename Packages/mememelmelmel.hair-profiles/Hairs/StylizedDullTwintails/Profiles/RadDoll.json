@@ -1,0 +1,34 @@
+﻿{
+  "overrides": {
+    "/Hair_Bangs": {
+      "SkinnedMeshRenderer": {
+        "blendShape.Bangs: ExpandDepth": "64.8"
+      }
+    },
+    "": {
+      "Transform": {
+        "m_LocalScale.x": "1.1",
+        "m_LocalScale.y": "1.1",
+        "m_LocalScale.z": "1.1",
+        "m_LocalPosition.y": "1.0525",
+        "m_LocalPosition.z": "-0.0541",
+        "m_ConstrainProportionsScale": "1"
+      }
+    },
+    "/Hair": {
+      "SkinnedMeshRenderer": {
+        "blendShape.Bangs: ExpandDepth": "64.8",
+        "blendShape.BackSide: MoveForward": "24.9",
+        "blendShape.BackSide: MoveDownward": "34.7",
+        "blendShape.BackSide: ExpandDepth": "16.7"
+      }
+    },
+    "/Hair_BackSide": {
+      "SkinnedMeshRenderer": {
+        "blendShape.BackSide: MoveForward": "24.9",
+        "blendShape.BackSide: MoveDownward": "34.7",
+        "blendShape.BackSide: ExpandDepth": "16.7"
+      }
+    }
+  }
+}
