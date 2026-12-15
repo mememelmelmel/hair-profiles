@@ -3,6 +3,7 @@
   "scripts": {
     "generate-bundles": "node node_modules/tsx/dist/cli.mjs scripts/generate-bundles.ts",
     "generate-readmes": "node node_modules/tsx/dist/cli.mjs scripts/generate-readmes.ts",
+    "generate-avatar-lists": "node node_modules/tsx/dist/cli.mjs scripts/generate-avatar-lists.ts",
     "format": "node node_modules/@biomejs/biome/bin/biome format --write .",
     "format:check": "node node_modules/@biomejs/biome/bin/biome format .",
     "check": "node node_modules/@biomejs/biome/bin/biome check .",
