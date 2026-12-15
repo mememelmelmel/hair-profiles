@@ -522,5 +522,125 @@
   "Tomino": {
     "name": "トミノ",
     "itemUrl": "https://booth.pm/ja/items/4930449"
+  },
+  "Shiroa": {
+    "name": "シロア",
+    "itemUrl": "https://booth.pm/ja/items/8425617"
+  },
+  "Tokumeisan": {
+    "name": "トクメイ",
+    "itemUrl": "https://booth.pm/ja/items/6193571"
+  },
+  "Miriam": {
+    "name": "ミリアム",
+    "itemUrl": "https://booth.pm/ja/items/8339077"
+  },
+  "NanaseNoir": {
+    "name": "ナナセノワール",
+    "itemUrl": "https://booth.pm/ja/items/5827815"
+  },
+  "Chiyu": {
+    "name": "ちゆ",
+    "itemUrl": "https://booth.pm/ja/items/8942824"
+  },
+  "Neru": {
+    "name": "ねる",
+    "itemUrl": "https://booth.pm/ja/items/8725457"
+  },
+  "SiuSiu": {
+    "name": "SiuSiu",
+    "itemUrl": "https://booth.pm/ja/items/8426340"
+  },
+  "Iris": {
+    "name": "イリス",
+    "itemUrl": "https://booth.pm/ja/items/5209634"
+  },
+  "Powari": {
+    "name": "ぽわり",
+    "itemUrl": "https://booth.pm/ja/items/8352244"
+  },
+  "Miredo": {
+    "name": "ミレド",
+    "itemUrl": "https://booth.pm/ja/items/8906276"
+  },
+  "Haruka": {
+    "name": "はるか",
+    "itemUrl": "https://booth.pm/ja/items/8591283"
+  },
+  "Rokona": {
+    "name": "ロコナ",
+    "itemUrl": "https://booth.pm/ja/items/7682496"
+  },
+  "Daisy": {
+    "name": "デイジー",
+    "itemUrl": "https://booth.pm/ja/items/9055819"
+  },
+  "Selena": {
+    "name": "セレナ",
+    "itemUrl": "https://booth.pm/ja/items/8545785"
+  },
+  "Urara": {
+    "name": "うらら",
+    "itemUrl": "https://booth.pm/ja/items/8166471"
+  },
+  "Melvii": {
+    "name": "メルヴィ",
+    "itemUrl": "https://booth.pm/ja/items/8727844"
+  },
+  "Repi": {
+    "name": "レピ",
+    "itemUrl": "https://booth.pm/ja/items/9016663"
+  },
+  "Lurie": {
+    "name": "ルリエ",
+    "itemUrl": "https://booth.pm/ja/items/7427949"
+  },
+  "Yumeka": {
+    "name": "ゆめか",
+    "itemUrl": "https://booth.pm/ja/items/8672657"
+  },
+  "Platinum": {
+    "name": "プラチナ",
+    "itemUrl": "https://booth.pm/ja/items/3950859"
+  },
+  "Kogomi": {
+    "name": "こごみ",
+    "itemUrl": "https://booth.pm/ja/items/8779825"
+  },
+  "Ryumii": {
+    "name": "リュミィ",
+    "itemUrl": "https://booth.pm/ja/items/8393733"
+  },
+  "Grus": {
+    "name": "ぐるす",
+    "itemUrl": "https://booth.pm/ja/items/3190100"
+  },
+  "Cornet": {
+    "name": "コロネ",
+    "itemUrl": "https://booth.pm/ja/items/5776079"
+  },
+  "Linne": {
+    "name": "リンネ",
+    "itemUrl": "https://booth.pm/ja/items/8355117"
+  },
+  "Kaguya": {
+    "name": "輝夜",
+    "itemUrl": "https://booth.pm/ja/items/8562330"
+  },
+  "Nakiya": {
+    "name": "泣夜",
+    "itemUrl": "https://booth.pm/ja/items/7924603"
+  },
+  "Elusion": {
+    "name": "エルシオン",
+    "itemUrl": "https://booth.pm/ja/items/6663666"
+  },
+  "Kanata": {
+    "name": "彼方",
+    "itemUrl": "https://booth.pm/ja/items/6813995"
+  },
+  "Caprilina": {
+    "name": "カプリィナ",
+    "itemUrl": "https://booth.pm/ja/items/7916420"
   }
 }
