@@ -126,6 +126,35 @@
       }
     }
   },
+  "Caprilina": {
+    "overrides": {
+      "/Hair_BackSide": {
+        "SkinnedMeshRenderer": {
+          "blendShape.BackSide: ExpandDepth": "37"
+        }
+      },
+      "": {
+        "Transform": {
+          "m_LocalScale.x": "0.9",
+          "m_LocalScale.y": "0.9",
+          "m_LocalScale.z": "0.9",
+          "m_LocalPosition.x": "0",
+          "m_LocalPosition.y": "0.8963",
+          "m_LocalPosition.z": "-0.0209",
+          "m_LocalRotation.w": "1",
+          "m_LocalRotation.x": "0",
+          "m_LocalRotation.y": "0",
+          "m_LocalRotation.z": "0",
+          "m_ConstrainProportionsScale": "1"
+        }
+      },
+      "/Hair": {
+        "SkinnedMeshRenderer": {
+          "blendShape.BackSide: ExpandDepth": "37"
+        }
+      }
+    }
+  },
   "Cazalis": {
     "overrides": {
       "": {
@@ -172,6 +201,31 @@
         "Transform": {
           "m_LocalPosition.y": "1.0060996",
           "m_LocalPosition.z": "-0.0316"
+        }
+      }
+    }
+  },
+  "Chiyu": {
+    "overrides": {
+      "/Hair_BackSide": {
+        "SkinnedMeshRenderer": {
+          "blendShape.BackSide: ExpandDepth": "72"
+        }
+      },
+      "": {
+        "Transform": {
+          "m_LocalPosition.x": "0",
+          "m_LocalPosition.y": "1.1098",
+          "m_LocalPosition.z": "0.0021",
+          "m_LocalRotation.w": "1",
+          "m_LocalRotation.x": "0",
+          "m_LocalRotation.y": "0",
+          "m_LocalRotation.z": "0"
+        }
+      },
+      "/Hair": {
+        "SkinnedMeshRenderer": {
+          "blendShape.BackSide: ExpandDepth": "72"
         }
       }
     }
@@ -223,6 +277,59 @@
       }
     }
   },
+  "Cornet": {
+    "overrides": {
+      "": {
+        "Transform": {
+          "m_LocalScale.x": "1.3",
+          "m_LocalScale.y": "1.3",
+          "m_LocalScale.z": "1.3",
+          "m_LocalPosition.x": "0",
+          "m_LocalPosition.y": "0.6831",
+          "m_LocalPosition.z": "-0.0186",
+          "m_LocalRotation.w": "1",
+          "m_LocalRotation.x": "0",
+          "m_LocalRotation.y": "0",
+          "m_LocalRotation.z": "0",
+          "m_ConstrainProportionsScale": "1"
+        }
+      },
+      "/Hair": {
+        "SkinnedMeshRenderer": {
+          "blendShape.BackSide: ExpandDepth": "74"
+        }
+      }
+    }
+  },
+  "Daisy": {
+    "overrides": {
+      "/Hair_BackSide": {
+        "SkinnedMeshRenderer": {
+          "blendShape.BackSide: ExpandDepth": "22.1"
+        }
+      },
+      "": {
+        "Transform": {
+          "m_LocalScale.x": "0.9",
+          "m_LocalScale.y": "0.9",
+          "m_LocalScale.z": "0.9",
+          "m_LocalPosition.x": "0",
+          "m_LocalPosition.y": "1.0549",
+          "m_LocalPosition.z": "-0.0281",
+          "m_LocalRotation.w": "1",
+          "m_LocalRotation.x": "0",
+          "m_LocalRotation.y": "0",
+          "m_LocalRotation.z": "0",
+          "m_ConstrainProportionsScale": "1"
+        }
+      },
+      "/Hair": {
+        "SkinnedMeshRenderer": {
+          "blendShape.BackSide: ExpandDepth": "22.1"
+        }
+      }
+    }
+  },
   "Deltaflair": {
     "overrides": {
       "": {
@@ -263,6 +370,31 @@
           "m_LocalScale.z": "0.97",
           "m_LocalPosition.y": "1.090423",
           "m_LocalPosition.z": "-0.0086"
+        }
+      }
+    }
+  },
+  "Elusion": {
+    "overrides": {
+      "/Hair_BackSide": {
+        "SkinnedMeshRenderer": {
+          "blendShape.BackSide: ExpandDepth": "49.9"
+        }
+      },
+      "": {
+        "Transform": {
+          "m_LocalPosition.x": "0",
+          "m_LocalPosition.y": "0.615",
+          "m_LocalPosition.z": "-0.0254",
+          "m_LocalRotation.w": "1",
+          "m_LocalRotation.x": "0",
+          "m_LocalRotation.y": "0",
+          "m_LocalRotation.z": "0"
+        }
+      },
+      "/Hair": {
+        "SkinnedMeshRenderer": {
+          "blendShape.BackSide: ExpandDepth": "49.9"
         }
       }
     }
@@ -356,6 +488,35 @@
       }
     }
   },
+  "Grus": {
+    "overrides": {
+      "/Hair_BackSide": {
+        "SkinnedMeshRenderer": {
+          "blendShape.BackSide: ExpandDepth": "89.4"
+        }
+      },
+      "": {
+        "Transform": {
+          "m_LocalScale.x": "1.2",
+          "m_LocalScale.y": "1.2",
+          "m_LocalScale.z": "1.2",
+          "m_LocalPosition.x": "0",
+          "m_LocalPosition.y": "1.3848",
+          "m_LocalPosition.z": "0.0194",
+          "m_LocalRotation.w": "1",
+          "m_LocalRotation.x": "0",
+          "m_LocalRotation.y": "0",
+          "m_LocalRotation.z": "0",
+          "m_ConstrainProportionsScale": "1"
+        }
+      },
+      "/Hair": {
+        "SkinnedMeshRenderer": {
+          "blendShape.BackSide: ExpandDepth": "89.4"
+        }
+      }
+    }
+  },
   "Haina": {
     "overrides": {
       "": {
@@ -436,6 +597,31 @@
       }
     }
   },
+  "Haruka": {
+    "overrides": {
+      "/Hair_BackSide": {
+        "SkinnedMeshRenderer": {
+          "blendShape.BackSide: ExpandDepth": "74"
+        }
+      },
+      "": {
+        "Transform": {
+          "m_LocalPosition.x": "0",
+          "m_LocalPosition.y": "1.3961",
+          "m_LocalPosition.z": "0.0169",
+          "m_LocalRotation.w": "1",
+          "m_LocalRotation.x": "0",
+          "m_LocalRotation.y": "0",
+          "m_LocalRotation.z": "0"
+        }
+      },
+      "/Hair": {
+        "SkinnedMeshRenderer": {
+          "blendShape.BackSide: ExpandDepth": "74"
+        }
+      }
+    }
+  },
   "Hikarun": {
     "overrides": {
       "": {
@@ -487,6 +673,38 @@
       }
     }
   },
+  "Iris": {
+    "overrides": {
+      "/Hair_BackSide": {
+        "SkinnedMeshRenderer": {
+          "blendShape.BackSide: ExpandDepth": "81.9"
+        }
+      },
+      "": {
+        "Transform": {
+          "m_LocalScale.x": "1.05",
+          "m_LocalScale.y": "1.05",
+          "m_LocalScale.z": "1.05",
+          "m_LocalPosition.x": "0",
+          "m_LocalPosition.y": "1.1368",
+          "m_LocalPosition.z": "-0.0084",
+          "m_LocalRotation.w": "1",
+          "m_LocalRotation.x": "0",
+          "m_LocalRotation.y": "0",
+          "m_LocalRotation.z": "0",
+          "m_ConstrainProportionsScale": "1"
+        }
+      },
+      "/Hair": {
+        "SkinnedMeshRenderer": {
+          "blendShape.BackSide: ExpandDepth": "81.9"
+        },
+        "Transform": {
+          "m_ConstrainProportionsScale": "1"
+        }
+      }
+    }
+  },
   "Isanai": {
     "overrides": {
       "": {
@@ -497,6 +715,56 @@
           "m_LocalPosition.y": "0.619",
           "m_LocalPosition.z": "-0.0054",
           "m_ConstrainProportionsScale": "1"
+        }
+      }
+    }
+  },
+  "Kaguya": {
+    "overrides": {
+      "/Hair_BackSide": {
+        "SkinnedMeshRenderer": {
+          "blendShape.BackSide: ExpandDepth": "82.1"
+        }
+      },
+      "": {
+        "Transform": {
+          "m_LocalPosition.x": "0",
+          "m_LocalPosition.y": "1.0216",
+          "m_LocalPosition.z": "0.0144",
+          "m_LocalRotation.w": "1",
+          "m_LocalRotation.x": "0",
+          "m_LocalRotation.y": "0",
+          "m_LocalRotation.z": "0"
+        }
+      },
+      "/Hair": {
+        "SkinnedMeshRenderer": {
+          "blendShape.BackSide: ExpandDepth": "82.1"
+        }
+      }
+    }
+  },
+  "Kanata": {
+    "overrides": {
+      "/Hair_BackSide": {
+        "SkinnedMeshRenderer": {
+          "blendShape.BackSide: ExpandDepth": "80.3"
+        }
+      },
+      "": {
+        "Transform": {
+          "m_LocalPosition.x": "0",
+          "m_LocalPosition.y": "1.4459",
+          "m_LocalPosition.z": "0.0204",
+          "m_LocalRotation.w": "1",
+          "m_LocalRotation.x": "0",
+          "m_LocalRotation.y": "0",
+          "m_LocalRotation.z": "0"
+        }
+      },
+      "/Hair": {
+        "SkinnedMeshRenderer": {
+          "blendShape.BackSide: ExpandDepth": "80.3"
         }
       }
     }
@@ -580,6 +848,35 @@
         "Transform": {
           "m_LocalPosition.y": "0.63779956",
           "m_LocalPosition.z": "0.0044450006"
+        }
+      }
+    }
+  },
+  "Kogomi": {
+    "overrides": {
+      "/Hair_BackSide": {
+        "SkinnedMeshRenderer": {
+          "blendShape.BackSide: ExpandDepth": "53.1"
+        }
+      },
+      "": {
+        "Transform": {
+          "m_LocalScale.x": "1.15",
+          "m_LocalScale.y": "1.15",
+          "m_LocalScale.z": "1.15",
+          "m_LocalPosition.x": "0",
+          "m_LocalPosition.y": "1.0179",
+          "m_LocalPosition.z": "0.0033",
+          "m_LocalRotation.w": "1",
+          "m_LocalRotation.x": "0",
+          "m_LocalRotation.y": "0",
+          "m_LocalRotation.z": "0",
+          "m_ConstrainProportionsScale": "1"
+        }
+      },
+      "/Hair": {
+        "SkinnedMeshRenderer": {
+          "blendShape.BackSide: ExpandDepth": "53.1"
         }
       }
     }
@@ -892,6 +1189,31 @@
       }
     }
   },
+  "Linne": {
+    "overrides": {
+      "/Hair_BackSide": {
+        "SkinnedMeshRenderer": {
+          "blendShape.BackSide: ExpandDepth": "53.2"
+        }
+      },
+      "": {
+        "Transform": {
+          "m_LocalPosition.x": "0",
+          "m_LocalPosition.y": "1.2394",
+          "m_LocalPosition.z": "-0.0181",
+          "m_LocalRotation.w": "1",
+          "m_LocalRotation.x": "0",
+          "m_LocalRotation.y": "0",
+          "m_LocalRotation.z": "0"
+        }
+      },
+      "/Hair": {
+        "SkinnedMeshRenderer": {
+          "blendShape.BackSide: ExpandDepth": "53.2"
+        }
+      }
+    }
+  },
   "Luchika": {
     "overrides": {
       "/Hair_BackSide": {
@@ -1003,6 +1325,30 @@
           "m_LocalScale.z": "0.963",
           "m_LocalPosition.y": "1.0061",
           "m_LocalPosition.z": "-0.0255"
+        }
+      }
+    }
+  },
+  "Lurie": {
+    "overrides": {
+      "": {
+        "Transform": {
+          "m_LocalScale.x": "1.02",
+          "m_LocalScale.y": "1.02",
+          "m_LocalScale.z": "1.02",
+          "m_LocalPosition.x": "0",
+          "m_LocalPosition.y": "1.1582",
+          "m_LocalPosition.z": "-0.0223",
+          "m_LocalRotation.w": "1",
+          "m_LocalRotation.x": "0",
+          "m_LocalRotation.y": "0",
+          "m_LocalRotation.z": "0",
+          "m_ConstrainProportionsScale": "1"
+        }
+      },
+      "/Hair": {
+        "SkinnedMeshRenderer": {
+          "blendShape.BackSide: ExpandDepth": "67.7"
         }
       }
     }
@@ -1199,6 +1545,31 @@
       }
     }
   },
+  "Melvii": {
+    "overrides": {
+      "/Hair_BackSide": {
+        "SkinnedMeshRenderer": {
+          "blendShape.BackSide: ExpandDepth": "82.1"
+        }
+      },
+      "": {
+        "Transform": {
+          "m_LocalPosition.x": "0",
+          "m_LocalPosition.y": "0.616",
+          "m_LocalPosition.z": "-0.002",
+          "m_LocalRotation.w": "1",
+          "m_LocalRotation.x": "0",
+          "m_LocalRotation.y": "0",
+          "m_LocalRotation.z": "0"
+        }
+      },
+      "/Hair": {
+        "SkinnedMeshRenderer": {
+          "blendShape.BackSide: ExpandDepth": "82.1"
+        }
+      }
+    }
+  },
   "Midaris": {
     "overrides": {
       "/Hair_BackSide": {
@@ -1327,6 +1698,60 @@
       "/Hair": {
         "SkinnedMeshRenderer": {
           "blendShape.BackSide: ExpandDepth": "29.3"
+        }
+      }
+    }
+  },
+  "Miredo": {
+    "overrides": {
+      "/Hair_BackSide": {
+        "SkinnedMeshRenderer": {
+          "blendShape.BackSide: ExpandDepth": "63.6"
+        }
+      },
+      "": {
+        "Transform": {
+          "m_LocalPosition.x": "0",
+          "m_LocalPosition.y": "1.1566",
+          "m_LocalPosition.z": "-0.0148",
+          "m_LocalRotation.w": "1",
+          "m_LocalRotation.x": "0",
+          "m_LocalRotation.y": "0",
+          "m_LocalRotation.z": "0"
+        }
+      },
+      "/Hair": {
+        "SkinnedMeshRenderer": {
+          "blendShape.BackSide: ExpandDepth": "63.6"
+        }
+      }
+    }
+  },
+  "Miriam": {
+    "overrides": {
+      "/Hair_BackSide": {
+        "SkinnedMeshRenderer": {
+          "blendShape.BackSide: ExpandDepth": "60"
+        }
+      },
+      "": {
+        "Transform": {
+          "m_LocalScale.x": "1.04",
+          "m_LocalScale.y": "1.04",
+          "m_LocalScale.z": "1.04",
+          "m_LocalPosition.x": "0",
+          "m_LocalPosition.y": "1.163",
+          "m_LocalPosition.z": "-0.0238",
+          "m_LocalRotation.w": "1",
+          "m_LocalRotation.x": "0",
+          "m_LocalRotation.y": "0",
+          "m_LocalRotation.z": "0",
+          "m_ConstrainProportionsScale": "1"
+        }
+      },
+      "/Hair": {
+        "SkinnedMeshRenderer": {
+          "blendShape.BackSide: ExpandDepth": "60"
         }
       }
     }
@@ -1477,6 +1902,54 @@
       }
     }
   },
+  "Nakiya": {
+    "overrides": {
+      "": {
+        "Transform": {
+          "m_LocalPosition.x": "0",
+          "m_LocalPosition.y": "1.5439",
+          "m_LocalPosition.z": "0",
+          "m_LocalRotation.w": "1",
+          "m_LocalRotation.x": "0",
+          "m_LocalRotation.y": "0",
+          "m_LocalRotation.z": "0"
+        }
+      },
+      "/Hair": {
+        "SkinnedMeshRenderer": {
+          "blendShape.BackSide: ExpandDepth": "63.2"
+        }
+      }
+    }
+  },
+  "NanaseNoir": {
+    "overrides": {
+      "/Hair_BackSide": {
+        "SkinnedMeshRenderer": {
+          "blendShape.BackSide: ExpandDepth": "35.5"
+        }
+      },
+      "": {
+        "Transform": {
+          "m_LocalPosition.x": "0",
+          "m_LocalPosition.y": "1.103",
+          "m_LocalPosition.z": "-0.0053",
+          "m_LocalRotation.w": "1",
+          "m_LocalRotation.x": "0",
+          "m_LocalRotation.y": "0",
+          "m_LocalRotation.z": "0"
+        }
+      },
+      "/Hair": {
+        "SkinnedMeshRenderer": {
+          "blendShape.BackSide: ExpandDepth": "35.5"
+        },
+        "Transform": {
+          "m_ConstrainProportionsScale": "1"
+        }
+      }
+    }
+  },
   "Nanodevi": {
     "overrides": {
       "/Hair_BackSide": {
@@ -1561,6 +2034,25 @@
       "/Hair_Bangs": {
         "SkinnedMeshRenderer": {
           "blendShape.Bangs: ExpandDepth": "42.7"
+        }
+      }
+    }
+  },
+  "Neru": {
+    "overrides": {
+      "": {
+        "Transform": {
+          "m_LocalScale.x": "0.92",
+          "m_LocalScale.y": "0.92",
+          "m_LocalScale.z": "0.92",
+          "m_LocalPosition.x": "0",
+          "m_LocalPosition.y": "0.6946",
+          "m_LocalPosition.z": "-0.0199",
+          "m_LocalRotation.w": "1",
+          "m_LocalRotation.x": "0",
+          "m_LocalRotation.y": "0",
+          "m_LocalRotation.z": "0",
+          "m_ConstrainProportionsScale": "1"
         }
       }
     }
@@ -1732,6 +2224,35 @@
       }
     }
   },
+  "Platinum": {
+    "overrides": {
+      "/Hair_BackSide": {
+        "SkinnedMeshRenderer": {
+          "blendShape.BackSide: ExpandDepth": "51"
+        }
+      },
+      "": {
+        "Transform": {
+          "m_LocalScale.x": "1.1",
+          "m_LocalScale.y": "1.1",
+          "m_LocalScale.z": "1.1",
+          "m_LocalPosition.x": "0",
+          "m_LocalPosition.y": "1.1623",
+          "m_LocalPosition.z": "-0.0185",
+          "m_LocalRotation.w": "1",
+          "m_LocalRotation.x": "0",
+          "m_LocalRotation.y": "0",
+          "m_LocalRotation.z": "0",
+          "m_ConstrainProportionsScale": "1"
+        }
+      },
+      "/Hair": {
+        "SkinnedMeshRenderer": {
+          "blendShape.BackSide: ExpandDepth": "51"
+        }
+      }
+    }
+  },
   "Plum": {
     "overrides": {
       "/Hair_BackSide": {
@@ -1767,6 +2288,31 @@
           "m_LocalScale.z": "0.8",
           "m_LocalPosition.y": "0.9115",
           "m_LocalPosition.z": "-0.002355"
+        }
+      }
+    }
+  },
+  "Powari": {
+    "overrides": {
+      "/Hair_BackSide": {
+        "SkinnedMeshRenderer": {
+          "blendShape.BackSide: ExpandDepth": "42.9"
+        }
+      },
+      "": {
+        "Transform": {
+          "m_LocalPosition.x": "0",
+          "m_LocalPosition.y": "0.8694",
+          "m_LocalPosition.z": "-0.0091",
+          "m_LocalRotation.w": "1",
+          "m_LocalRotation.x": "0",
+          "m_LocalRotation.y": "0",
+          "m_LocalRotation.z": "0"
+        }
+      },
+      "/Hair": {
+        "SkinnedMeshRenderer": {
+          "blendShape.BackSide: ExpandDepth": "42.9"
         }
       }
     }
@@ -1843,6 +2389,34 @@
       "/Hair": {
         "SkinnedMeshRenderer": {
           "blendShape.BackSide: ExpandDepth": "67.7"
+        }
+      }
+    }
+  },
+  "Repi": {
+    "overrides": {
+      "/Hair_BackSide": {
+        "SkinnedMeshRenderer": {
+          "blendShape.BackSide: ExpandDepth": "41.1"
+        }
+      },
+      "": {
+        "Transform": {
+          "m_LocalScale.x": "1.0619",
+          "m_LocalScale.y": "1.0619",
+          "m_LocalScale.z": "1.0619",
+          "m_LocalPosition.x": "0.0000034979",
+          "m_LocalPosition.y": "1.1771",
+          "m_LocalPosition.z": "-0.0125",
+          "m_LocalRotation.w": "1",
+          "m_LocalRotation.x": "0",
+          "m_LocalRotation.y": "0",
+          "m_LocalRotation.z": "0"
+        }
+      },
+      "/Hair": {
+        "SkinnedMeshRenderer": {
+          "blendShape.BackSide: ExpandDepth": "41.1"
         }
       }
     }
@@ -1951,6 +2525,24 @@
       "/Hair_Bangs": {
         "SkinnedMeshRenderer": {
           "blendShape.Bangs: ExpandDepth": "36.5"
+        }
+      }
+    }
+  },
+  "Rokona": {
+    "overrides": {
+      "": {
+        "Transform": {
+          "m_LocalScale.x": "1.1616027",
+          "m_LocalScale.y": "1.1616027",
+          "m_LocalScale.z": "1.1616027",
+          "m_LocalPosition.x": "0.0000091359",
+          "m_LocalPosition.y": "1.2751",
+          "m_LocalPosition.z": "-0.0122",
+          "m_LocalRotation.w": "1",
+          "m_LocalRotation.x": "0",
+          "m_LocalRotation.y": "0",
+          "m_LocalRotation.z": "0"
         }
       }
     }
@@ -2070,6 +2662,21 @@
       }
     }
   },
+  "Ryumii": {
+    "overrides": {
+      "": {
+        "Transform": {
+          "m_LocalPosition.x": "0",
+          "m_LocalPosition.y": "0.5708",
+          "m_LocalPosition.z": "-0.0271",
+          "m_LocalRotation.w": "1",
+          "m_LocalRotation.x": "0",
+          "m_LocalRotation.y": "0",
+          "m_LocalRotation.z": "0"
+        }
+      }
+    }
+  },
   "Salt": {
     "overrides": {
       "": {
@@ -2141,6 +2748,21 @@
           "m_LocalPosition.x": "0.0000029982",
           "m_LocalPosition.y": "1.0927",
           "m_LocalPosition.z": "0.0026",
+          "m_LocalRotation.w": "1",
+          "m_LocalRotation.x": "0",
+          "m_LocalRotation.y": "0",
+          "m_LocalRotation.z": "0"
+        }
+      }
+    }
+  },
+  "Selena": {
+    "overrides": {
+      "": {
+        "Transform": {
+          "m_LocalPosition.x": "0",
+          "m_LocalPosition.y": "1.0533",
+          "m_LocalPosition.z": "-0.0182",
           "m_LocalRotation.w": "1",
           "m_LocalRotation.x": "0",
           "m_LocalRotation.y": "0",
@@ -2264,6 +2886,35 @@
       }
     }
   },
+  "Shiroa": {
+    "overrides": {
+      "/Hair_BackSide": {
+        "SkinnedMeshRenderer": {
+          "blendShape.BackSide: ExpandDepth": "55.5"
+        }
+      },
+      "": {
+        "Transform": {
+          "m_LocalScale.x": "1.05",
+          "m_LocalScale.y": "1.05",
+          "m_LocalScale.z": "1.05",
+          "m_LocalPosition.x": "0",
+          "m_LocalPosition.y": "1.0974",
+          "m_LocalPosition.z": "-0.0108",
+          "m_LocalRotation.w": "1",
+          "m_LocalRotation.x": "0",
+          "m_LocalRotation.y": "0",
+          "m_LocalRotation.z": "0",
+          "m_ConstrainProportionsScale": "1"
+        }
+      },
+      "/Hair": {
+        "SkinnedMeshRenderer": {
+          "blendShape.BackSide: ExpandDepth": "55.5"
+        }
+      }
+    }
+  },
   "Shizuku": {
     "overrides": {
       "/Hair_BackSide": {
@@ -2347,6 +2998,35 @@
         },
         "Transform": {
           "m_LocalPosition.y": "0.0103"
+        }
+      }
+    }
+  },
+  "SiuSiu": {
+    "overrides": {
+      "/Hair_BackSide": {
+        "SkinnedMeshRenderer": {
+          "blendShape.BackSide: ExpandDepth": "59.1"
+        }
+      },
+      "": {
+        "Transform": {
+          "m_LocalScale.x": "1.05",
+          "m_LocalScale.y": "1.05",
+          "m_LocalScale.z": "1.05",
+          "m_LocalPosition.x": "0",
+          "m_LocalPosition.y": "1.329",
+          "m_LocalPosition.z": "-0.0012",
+          "m_LocalRotation.w": "1",
+          "m_LocalRotation.x": "0",
+          "m_LocalRotation.y": "0",
+          "m_LocalRotation.z": "0",
+          "m_ConstrainProportionsScale": "1"
+        }
+      },
+      "/Hair": {
+        "SkinnedMeshRenderer": {
+          "blendShape.BackSide: ExpandDepth": "59.1"
         }
       }
     }
@@ -2470,6 +3150,24 @@
       }
     }
   },
+  "Tokumeisan": {
+    "overrides": {
+      "": {
+        "ModularAvatarBoneProxy": {
+          "attachmentMode": "2"
+        },
+        "Transform": {
+          "m_LocalPosition.x": "0",
+          "m_LocalPosition.y": "1.1165",
+          "m_LocalPosition.z": "0.0213",
+          "m_LocalRotation.w": "1",
+          "m_LocalRotation.x": "0",
+          "m_LocalRotation.y": "0",
+          "m_LocalRotation.z": "0"
+        }
+      }
+    }
+  },
   "Tomino": {
     "overrides": {
       "": {
@@ -2534,6 +3232,35 @@
       "/Hair": {
         "SkinnedMeshRenderer": {
           "blendShape.BackSide: ExpandDepth": "43.8"
+        }
+      }
+    }
+  },
+  "Urara": {
+    "overrides": {
+      "/Hair_BackSide": {
+        "SkinnedMeshRenderer": {
+          "blendShape.BackSide: ExpandDepth": "49.2"
+        }
+      },
+      "": {
+        "Transform": {
+          "m_LocalScale.x": "1.02",
+          "m_LocalScale.y": "1.02",
+          "m_LocalScale.z": "1.02",
+          "m_LocalPosition.x": "0",
+          "m_LocalPosition.y": "1.135",
+          "m_LocalPosition.z": "0.0049",
+          "m_LocalRotation.w": "1",
+          "m_LocalRotation.x": "0",
+          "m_LocalRotation.y": "0",
+          "m_LocalRotation.z": "0",
+          "m_ConstrainProportionsScale": "1"
+        }
+      },
+      "/Hair": {
+        "SkinnedMeshRenderer": {
+          "blendShape.BackSide: ExpandDepth": "49.2"
         }
       }
     }
@@ -2717,6 +3444,35 @@
       "/Hair": {
         "SkinnedMeshRenderer": {
           "blendShape.BackSide: ExpandDepth": "85.2"
+        }
+      }
+    }
+  },
+  "Yumeka": {
+    "overrides": {
+      "/Hair_BackSide": {
+        "SkinnedMeshRenderer": {
+          "blendShape.BackSide: ExpandDepth": "29.3"
+        }
+      },
+      "": {
+        "Transform": {
+          "m_LocalScale.x": "1.08",
+          "m_LocalScale.y": "1.08",
+          "m_LocalScale.z": "1.08",
+          "m_LocalPosition.x": "0",
+          "m_LocalPosition.y": "1.143",
+          "m_LocalPosition.z": "-0.0387",
+          "m_LocalRotation.w": "1",
+          "m_LocalRotation.x": "0",
+          "m_LocalRotation.y": "0",
+          "m_LocalRotation.z": "0",
+          "m_ConstrainProportionsScale": "1"
+        }
+      },
+      "/Hair": {
+        "SkinnedMeshRenderer": {
+          "blendShape.BackSide: ExpandDepth": "29.3"
         }
       }
     }
